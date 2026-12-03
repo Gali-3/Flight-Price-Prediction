@@ -1,0 +1,10 @@
+
+pandas==2.2.3
+numpy
+matplotlib
+seaborn
+scikit-learn
+openpyxl
+jupyter
+ipykernel
+joblib
